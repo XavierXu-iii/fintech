@@ -35,7 +35,6 @@
 |-- models/                          # 已导出的 sklearn joblib 模型工件
 |-- configs/                         # 分流器 guard 配置
 |-- data/hf_data/                    # 最终使用的外部增强数据
-|-- data/raw/                        # 原始 Excel 数据备份
 |-- outputs/llm_labeling_splits/     # 银标签拆分、最终预测、报告、图表
 |-- prompts/                         # MiMo/LLM 标注 prompt
 |-- docs/                            # 项目报告和图
@@ -44,7 +43,7 @@
 `-- README.md
 ```
 
-三个原始 Excel 也保留在仓库根目录，因为现有拆分脚本会在项目根目录自动识别 `*.xlsx`。
+三份原始 Excel 已按交付要求排除，没有上传到仓库。现有模型、银标签拆分和评估结果已经包含在仓库中，可以直接复现实验的预测与分流链路。
 
 ## Setup
 
@@ -79,7 +78,7 @@ python scripts\route_topk_predictions.py --pred outputs\llm_labeling_splits\arti
 
 ## Reproduce Training
 
-从原始 Excel 重新生成银标签拆分：
+如需从原始 Excel 重新生成银标签拆分，请先把三份 Excel 放到项目根目录，再运行：
 
 ```powershell
 python scripts\prepare_llm_labeling_splits.py
@@ -128,4 +127,4 @@ python scripts\run_mimo_llm_labeling.py
 
 ## GitHub Notes
 
-包内不含 API key、`__pycache__`、运行日志和旧的大型中间 zip。模型和数据文件单个都低于 GitHub 100MB 硬限制；如果使用网页上传遇到 25MB 限制，请用 Git CLI 或 GitHub Desktop。
+包内不含 API key、三份原始 Excel、`__pycache__`、运行日志和旧的大型中间 zip。模型和数据文件单个都低于 GitHub 100MB 硬限制；如果使用网页上传遇到 25MB 限制，请用 Git CLI 或 GitHub Desktop。

@@ -1,0 +1,52 @@
+{
+  "rows": 18623,
+  "columns": [
+    "record_id",
+    "split",
+    "product_description",
+    "clean_text",
+    "cargo_keywords_text",
+    "cargo_core_text",
+    "silver_label",
+    "final_cn_code",
+    "final_cn_name",
+    "final_cn_chapter",
+    "final_reliability",
+    "big_class_training_ok",
+    "preserve_multi_codes",
+    "sample_weight"
+  ],
+  "label_counts": {
+    "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件": 4962,
+    "纺织原料及纺织制品": 3520,
+    "贱金属及其制品": 3298,
+    "塑料及其制品；橡胶及其制品": 3050,
+    "化学工业及其相关工业的产品": 1630,
+    "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件": 1426,
+    "生皮、皮革、毛皮及其制品；鞍具及挽具；旅游用品、手提包及类似容器；动物肠线": 279,
+    "杂项制品": 123,
+    "车辆、航空器、船舶及有关运输设备": 109,
+    "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品": 98,
+    "木浆及其他纤维状纤维素浆；回收（废碎）纸及纸板": 63,
+    "矿产品": 24,
+    "木及木制品；木炭；软木及软木制品；稻草、秸秆、针茅或其他编结材料制品；篮筐及柳条编结品": 21,
+    "食品；饮料、酒及醋；烟草、烟草及烟草代用品的制品": 10,
+    "鞋、帽、伞、杖、鞭及其零件；已加工的羽毛及其制品；人造花；人发制品": 5,
+    "植物产品": 5
+  },
+  "final_reliability_counts": {
+    "high": 8113,
+    "medium_review_recommended": 7694,
+    "medium": 1704,
+    "low_for_exact_code_medium_for_primary_class": 1108,
+    "manual_medium": 3,
+    "manual_low_review_recommended": 1
+  },
+  "recommended_training_view": "clean_text",
+  "note": "cargo_keywords_text and cargo_core_text are closer to cargo-description style, but experiments showed clean_text currently gives better Top1 performance.",
+  "outputs": {
+    "csv": "D:\\studystudy\\Course\\Postgraduate\\M1\\fintech\\Fintech_project\\data\\hf_data\\hf_cargo_style_training.csv",
+    "jsonl": "D:\\studystudy\\Course\\Postgraduate\\M1\\fintech\\Fintech_project\\data\\hf_data\\hf_cargo_style_training.jsonl",
+    "summary": "D:\\studystudy\\Course\\Postgraduate\\M1\\fintech\\Fintech_project\\data\\hf_data\\hf_cargo_style_training_summary.json"
+  }
+}

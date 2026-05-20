@@ -1,0 +1,553 @@
+{
+  "input_prediction": "outputs\\llm_labeling_splits\\trained_hf_ensemble_top5_test_output.jsonl",
+  "gold": "D:\\studystudy\\Course\\Postgraduate\\M1\\fintech\\Fintech_project\\outputs\\llm_labeling_splits\\silver_labeled_test_gold.csv",
+  "thresholds": {
+    "direct_top1": {
+      "confidence": 0.75,
+      "top1_top2_margin": 0.45
+    },
+    "direct_top1_high_subtier": {
+      "confidence": 0.9,
+      "top1_top2_margin": 0.75
+    },
+    "topk_assist_min_confidence": 0.45,
+    "max_candidates": 5,
+    "downgrade_direct_normal_pred_labels": [
+      "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+      "矿产品",
+      "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+      "贱金属及其制品",
+      "塑料及其制品；橡胶及其制品",
+      "纺织原料及纺织制品"
+    ],
+    "downgrade_direct_all_pred_labels": [
+      "杂项制品",
+      "车辆、航空器、船舶及有关运输设备"
+    ],
+    "topk_to_manual_pred_labels": [
+      "植物产品"
+    ],
+    "manual_topk_rules": [
+      {
+        "pred_label": "贱金属及其制品",
+        "confidence_tier": "candidate",
+        "confidence_bands": [
+          "low",
+          "medium"
+        ]
+      },
+      {
+        "pred_label": "塑料及其制品；橡胶及其制品",
+        "confidence_tier": "candidate",
+        "confidence_bands": [
+          "low",
+          "medium_high"
+        ]
+      }
+    ],
+    "promote_topk_rules": []
+  },
+  "rows": 3081,
+  "route_counts": {
+    "direct_top1": 1701,
+    "topk_assist": 885,
+    "manual_review": 495
+  },
+  "routes": {
+    "direct_top1": {
+      "rows": 1701,
+      "coverage": 0.552093,
+      "avg_confidence": 0.937804,
+      "avg_margin": 0.917539,
+      "confidence_tier_counts": {
+        "high": 1366,
+        "normal": 335
+      },
+      "top1_accuracy": 0.981188,
+      "top2_hit_rate": 0.991182,
+      "top3_hit_rate": 0.995885,
+      "top4_hit_rate": 0.997061,
+      "top5_hit_rate": 0.997648
+    },
+    "topk_assist": {
+      "rows": 885,
+      "coverage": 0.287244,
+      "avg_confidence": 0.718005,
+      "avg_margin": 0.596356,
+      "confidence_tier_counts": {
+        "candidate": 535,
+        "guarded_candidate": 203,
+        "guarded_high": 92,
+        "guarded_normal": 55
+      },
+      "top1_accuracy": 0.816949,
+      "top2_hit_rate": 0.943503,
+      "top3_hit_rate": 0.966102,
+      "top4_hit_rate": 0.975141,
+      "top5_hit_rate": 0.984181
+    },
+    "manual_review": {
+      "rows": 495,
+      "coverage": 0.160662,
+      "avg_confidence": 0.37935,
+      "avg_margin": 0.177207,
+      "confidence_tier_counts": {
+        "low": 380,
+        "manual_guard_candidate": 13,
+        "manual_rule_candidate": 102
+      },
+      "top1_accuracy": 0.476768,
+      "top2_hit_rate": 0.648485,
+      "top3_hit_rate": 0.767677,
+      "top4_hit_rate": 0.834343,
+      "top5_hit_rate": 0.880808
+    }
+  },
+  "operating_summary": {
+    "auto_accept_rows": 1701,
+    "auto_accept_coverage": 0.552093,
+    "auto_accept_top1_accuracy": 0.981188,
+    "candidate_selection_rows": 885,
+    "candidate_selection_coverage": 0.287244,
+    "candidate_selection_top3_hit_rate": 0.966102,
+    "candidate_selection_top5_hit_rate": 0.984181,
+    "manual_review_rows": 495,
+    "manual_review_coverage": 0.160662
+  },
+  "diagnostics": {
+    "direct_top1": {
+      "gold_distribution_top10": [
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 655
+        },
+        {
+          "gold": "化学工业及其相关工业的产品",
+          "count": 222
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "count": 195
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "count": 161
+        },
+        {
+          "gold": "贱金属及其制品",
+          "count": 144
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "count": 126
+        },
+        {
+          "gold": "木浆及其他纤维状纤维素浆；回收（废碎）纸及纸板",
+          "count": 78
+        },
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "count": 30
+        },
+        {
+          "gold": "食品；饮料、酒及醋；烟草、烟草及烟草代用品的制品",
+          "count": 30
+        },
+        {
+          "gold": "矿产品",
+          "count": 17
+        }
+      ],
+      "top1_confusions_top10": [
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 5
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "塑料及其制品；橡胶及其制品",
+          "count": 4
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "贱金属及其制品",
+          "count": 3
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "pred": "化学工业及其相关工业的产品",
+          "count": 3
+        },
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 3
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "木浆及其他纤维状纤维素浆；回收（废碎）纸及纸板",
+          "count": 2
+        },
+        {
+          "gold": "贱金属及其制品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 2
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "pred": "塑料及其制品；橡胶及其制品",
+          "count": 1
+        },
+        {
+          "gold": "食品；饮料、酒及醋；烟草、烟草及烟草代用品的制品",
+          "pred": "植物产品",
+          "count": 1
+        },
+        {
+          "gold": "矿产品",
+          "pred": "木浆及其他纤维状纤维素浆；回收（废碎）纸及纸板",
+          "count": 1
+        }
+      ],
+      "top3_misses_top10": [
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 2
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 1
+        },
+        {
+          "gold": "食品；饮料、酒及醋；烟草、烟草及烟草代用品的制品",
+          "top1_pred": "植物产品",
+          "count": 1
+        },
+        {
+          "gold": "杂项制品",
+          "top1_pred": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "count": 1
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 1
+        },
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 1
+        }
+      ]
+    },
+    "topk_assist": {
+      "gold_distribution_top10": [
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 266
+        },
+        {
+          "gold": "杂项制品",
+          "count": 105
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "count": 104
+        },
+        {
+          "gold": "化学工业及其相关工业的产品",
+          "count": 77
+        },
+        {
+          "gold": "贱金属及其制品",
+          "count": 76
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "count": 73
+        },
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "count": 59
+        },
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "count": 35
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "count": 31
+        },
+        {
+          "gold": "矿产品",
+          "count": 31
+        }
+      ],
+      "top1_confusions_top10": [
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "杂项制品",
+          "count": 23
+        },
+        {
+          "gold": "化学工业及其相关工业的产品",
+          "pred": "矿产品",
+          "count": 11
+        },
+        {
+          "gold": "贱金属及其制品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 11
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "车辆、航空器、船舶及有关运输设备",
+          "count": 11
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 9
+        },
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 7
+        },
+        {
+          "gold": "贱金属及其制品",
+          "pred": "杂项制品",
+          "count": 6
+        },
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 5
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "count": 4
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "贱金属及其制品",
+          "count": 4
+        }
+      ],
+      "top3_misses_top10": [
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 4
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 3
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 2
+        },
+        {
+          "gold": "生皮、皮革、毛皮及其制品；鞍具及挽具；旅游用品、手提包及类似容器；动物肠线",
+          "top1_pred": "车辆、航空器、船舶及有关运输设备",
+          "count": 2
+        },
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 2
+        },
+        {
+          "gold": "贱金属及其制品",
+          "top1_pred": "杂项制品",
+          "count": 2
+        },
+        {
+          "gold": "贱金属及其制品",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 2
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 1
+        },
+        {
+          "gold": "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 1
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "top1_pred": "化学工业及其相关工业的产品",
+          "count": 1
+        }
+      ]
+    },
+    "manual_review": {
+      "gold_distribution_top10": [
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 97
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "count": 94
+        },
+        {
+          "gold": "贱金属及其制品",
+          "count": 93
+        },
+        {
+          "gold": "化学工业及其相关工业的产品",
+          "count": 53
+        },
+        {
+          "gold": "杂项制品",
+          "count": 25
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "count": 20
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "count": 20
+        },
+        {
+          "gold": "木浆及其他纤维状纤维素浆；回收（废碎）纸及纸板",
+          "count": 16
+        },
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "count": 15
+        },
+        {
+          "gold": "矿产品",
+          "count": 13
+        }
+      ],
+      "top1_confusions_top10": [
+        {
+          "gold": "贱金属及其制品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 24
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 18
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "贱金属及其制品",
+          "count": 14
+        },
+        {
+          "gold": "化学工业及其相关工业的产品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 10
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "塑料及其制品；橡胶及其制品",
+          "count": 9
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "pred": "贱金属及其制品",
+          "count": 8
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "pred": "塑料及其制品；橡胶及其制品",
+          "count": 7
+        },
+        {
+          "gold": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "pred": "化学工业及其相关工业的产品",
+          "count": 7
+        },
+        {
+          "gold": "车辆、航空器、船舶及有关运输设备",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 7
+        },
+        {
+          "gold": "杂项制品",
+          "pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 7
+        }
+      ],
+      "top3_misses_top10": [
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 8
+        },
+        {
+          "gold": "塑料及其制品；橡胶及其制品",
+          "top1_pred": "贱金属及其制品",
+          "count": 6
+        },
+        {
+          "gold": "贱金属及其制品",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 6
+        },
+        {
+          "gold": "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+          "top1_pred": "贱金属及其制品",
+          "count": 5
+        },
+        {
+          "gold": "木浆及其他纤维状纤维素浆；回收（废碎）纸及纸板",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 5
+        },
+        {
+          "gold": "化学工业及其相关工业的产品",
+          "top1_pred": "植物产品",
+          "count": 4
+        },
+        {
+          "gold": "杂项制品",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 4
+        },
+        {
+          "gold": "杂项制品",
+          "top1_pred": "贱金属及其制品",
+          "count": 4
+        },
+        {
+          "gold": "纺织原料及纺织制品",
+          "top1_pred": "塑料及其制品；橡胶及其制品",
+          "count": 3
+        },
+        {
+          "gold": "植物产品",
+          "top1_pred": "机器、机械器具、电气设备及其零件；录音机及放声机、电视图像、声音的录制和重放设备及其零件、附件",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "jsonl": "outputs\\llm_labeling_splits\\trained_hf_ensemble_refined_targeted_top5_routed_predictions.jsonl",
+    "csv": "outputs\\llm_labeling_splits\\trained_hf_ensemble_refined_targeted_top5_routed_predictions.csv",
+    "route_csvs": {
+      "direct_top1": "outputs\\llm_labeling_splits\\trained_hf_ensemble_refined_targeted_top5_direct_top1.csv",
+      "topk_assist": "outputs\\llm_labeling_splits\\trained_hf_ensemble_refined_targeted_top5_topk_assist.csv",
+      "manual_review": "outputs\\llm_labeling_splits\\trained_hf_ensemble_refined_targeted_top5_manual_review.csv"
+    },
+    "report": "outputs\\llm_labeling_splits\\trained_hf_ensemble_refined_targeted_top5_router_report.json"
+  }
+}

@@ -1,0 +1,149 @@
+﻿route,metric,item,count,share_within_route
+direct_top1,top1_error_pred_to_gold,塑料橡胶 -> 机器电气,4,0.0024906600249066002
+direct_top1,top1_error_pred_to_gold,贱金属 -> 机器电气,3,0.0018679950186799503
+direct_top1,top1_error_pred_to_gold,机器电气 -> 光学精密,3,0.0018679950186799503
+direct_top1,top1_error_pred_to_gold,化工 -> 塑料橡胶,2,0.0012453300124533001
+direct_top1,top1_error_pred_to_gold,机器电气 -> 车辆船舶,2,0.0012453300124533001
+direct_top1,top1_error_pred_to_gold,塑料橡胶 -> 石料陶瓷玻璃,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,木浆纸板 -> 机器电气,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,植物 -> 食品饮料,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,木浆纸板 -> 矿产品,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,塑料橡胶 -> 杂项,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,纺织 -> 鞋帽伞杖,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,石料陶瓷玻璃 -> 杂项,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,植物 -> 化工,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,贱金属 -> 杂项,1,0.0006226650062266501
+direct_top1,top1_error_pred_to_gold,机器电气 -> 纺织,1,0.0006226650062266501
+direct_top1,top3_miss_top1pred_to_gold,机器电气 -> 车辆船舶,2,0.0012453300124533001
+direct_top1,top3_miss_top1pred_to_gold,塑料橡胶 -> 石料陶瓷玻璃,1,0.0006226650062266501
+direct_top1,top3_miss_top1pred_to_gold,植物 -> 食品饮料,1,0.0006226650062266501
+direct_top1,top3_miss_top1pred_to_gold,石料陶瓷玻璃 -> 杂项,1,0.0006226650062266501
+direct_top1,top3_miss_top1pred_to_gold,塑料橡胶 -> 机器电气,1,0.0006226650062266501
+direct_top1,gold_distribution,机器电气,589,0.3667496886674969
+direct_top1,gold_distribution,化工,204,0.12702366127023662
+direct_top1,gold_distribution,纺织,195,0.12141967621419676
+direct_top1,gold_distribution,石料陶瓷玻璃,161,0.10024906600249066
+direct_top1,gold_distribution,贱金属,142,0.08841843088418432
+direct_top1,gold_distribution,塑料橡胶,125,0.07783312577833126
+direct_top1,gold_distribution,木浆纸板,78,0.048567870485678705
+direct_top1,gold_distribution,食品饮料,29,0.01805728518057285
+direct_top1,gold_distribution,光学精密,28,0.017434620174346202
+direct_top1,gold_distribution,矿产品,17,0.010585305105853052
+direct_top1,gold_distribution,木制品,11,0.00684931506849315
+direct_top1,gold_distribution,鞋帽伞杖,10,0.0062266500622665
+direct_top1,gold_distribution,皮革箱包,9,0.00560398505603985
+direct_top1,gold_distribution,植物,3,0.0018679950186799503
+direct_top1,gold_distribution,杂项,3,0.0018679950186799503
+direct_top1,gold_distribution,车辆船舶,2,0.0012453300124533001
+topk_assist,top1_error_pred_to_gold,杂项 -> 机器电气,23,0.023711340206185566
+topk_assist,top1_error_pred_to_gold,机器电气 -> 贱金属,13,0.013402061855670102
+topk_assist,top1_error_pred_to_gold,矿产品 -> 化工,11,0.01134020618556701
+topk_assist,top1_error_pred_to_gold,车辆船舶 -> 机器电气,11,0.01134020618556701
+topk_assist,top1_error_pred_to_gold,机器电气 -> 塑料橡胶,9,0.009278350515463918
+topk_assist,top1_error_pred_to_gold,机器电气 -> 车辆船舶,8,0.008247422680412371
+topk_assist,top1_error_pred_to_gold,机器电气 -> 光学精密,7,0.007216494845360825
+topk_assist,top1_error_pred_to_gold,杂项 -> 贱金属,6,0.006185567010309278
+topk_assist,top1_error_pred_to_gold,化工 -> 塑料橡胶,5,0.005154639175257732
+topk_assist,top1_error_pred_to_gold,光学精密 -> 机器电气,4,0.004123711340206186
+topk_assist,top1_error_pred_to_gold,贱金属 -> 机器电气,4,0.004123711340206186
+topk_assist,top1_error_pred_to_gold,化工 -> 矿产品,4,0.004123711340206186
+topk_assist,top1_error_pred_to_gold,杂项 -> 光学精密,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,杂项 -> 塑料橡胶,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,化工 -> 机器电气,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,纺织 -> 塑料橡胶,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,矿产品 -> 石料陶瓷玻璃,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,机器电气 -> 杂项,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,车辆船舶 -> 食品饮料,3,0.003092783505154639
+topk_assist,top1_error_pred_to_gold,光学精密 -> 塑料橡胶,3,0.003092783505154639
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 车辆船舶,4,0.004123711340206186
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 塑料橡胶,3,0.003092783505154639
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 石料陶瓷玻璃,2,0.002061855670103093
+topk_assist,top3_miss_top1pred_to_gold,车辆船舶 -> 皮革箱包,2,0.002061855670103093
+topk_assist,top3_miss_top1pred_to_gold,塑料橡胶 -> 光学精密,2,0.002061855670103093
+topk_assist,top3_miss_top1pred_to_gold,杂项 -> 贱金属,2,0.002061855670103093
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 贱金属,2,0.002061855670103093
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 光学精密,2,0.002061855670103093
+topk_assist,top3_miss_top1pred_to_gold,塑料橡胶 -> 纺织,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,化工 -> 纺织,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,纺织 -> 杂项,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,化工 -> 食品饮料,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,杂项 -> 光学精密,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,石料陶瓷玻璃 -> 纺织,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,纺织 -> 塑料橡胶,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,光学精密 -> 塑料橡胶,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 木制品,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,机器电气 -> 纺织,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,车辆船舶 -> 杂项,1,0.0010309278350515464
+topk_assist,top3_miss_top1pred_to_gold,化工 -> 矿产品,1,0.0010309278350515464
+topk_assist,gold_distribution,机器电气,332,0.3422680412371134
+topk_assist,gold_distribution,杂项,106,0.10927835051546392
+topk_assist,gold_distribution,塑料橡胶,95,0.0979381443298969
+topk_assist,gold_distribution,化工,95,0.0979381443298969
+topk_assist,gold_distribution,贱金属,78,0.08041237113402062
+topk_assist,gold_distribution,纺织,73,0.07525773195876288
+topk_assist,gold_distribution,车辆船舶,60,0.061855670103092786
+topk_assist,gold_distribution,光学精密,37,0.03814432989690722
+topk_assist,gold_distribution,石料陶瓷玻璃,31,0.031958762886597936
+topk_assist,gold_distribution,矿产品,31,0.031958762886597936
+topk_assist,gold_distribution,食品饮料,11,0.01134020618556701
+topk_assist,gold_distribution,木浆纸板,9,0.009278350515463918
+topk_assist,gold_distribution,木制品,6,0.006185567010309278
+topk_assist,gold_distribution,皮革箱包,4,0.004123711340206186
+topk_assist,gold_distribution,植物,1,0.0010309278350515464
+topk_assist,gold_distribution,鞋帽伞杖,1,0.0010309278350515464
+manual_review,top1_error_pred_to_gold,机器电气 -> 贱金属,24,0.047524752475247525
+manual_review,top1_error_pred_to_gold,机器电气 -> 塑料橡胶,18,0.03564356435643564
+manual_review,top1_error_pred_to_gold,贱金属 -> 机器电气,14,0.027722772277227723
+manual_review,top1_error_pred_to_gold,机器电气 -> 化工,10,0.019801980198019802
+manual_review,top1_error_pred_to_gold,塑料橡胶 -> 机器电气,9,0.01782178217821782
+manual_review,top1_error_pred_to_gold,贱金属 -> 塑料橡胶,8,0.015841584158415842
+manual_review,top1_error_pred_to_gold,塑料橡胶 -> 纺织,7,0.013861386138613862
+manual_review,top1_error_pred_to_gold,化工 -> 机器电气,7,0.013861386138613862
+manual_review,top1_error_pred_to_gold,机器电气 -> 车辆船舶,7,0.013861386138613862
+manual_review,top1_error_pred_to_gold,机器电气 -> 杂项,7,0.013861386138613862
+manual_review,top1_error_pred_to_gold,塑料橡胶 -> 杂项,5,0.009900990099009901
+manual_review,top1_error_pred_to_gold,贱金属 -> 石料陶瓷玻璃,5,0.009900990099009901
+manual_review,top1_error_pred_to_gold,化工 -> 塑料橡胶,5,0.009900990099009901
+manual_review,top1_error_pred_to_gold,机器电气 -> 纺织,5,0.009900990099009901
+manual_review,top1_error_pred_to_gold,塑料橡胶 -> 木浆纸板,5,0.009900990099009901
+manual_review,top1_error_pred_to_gold,塑料橡胶 -> 化工,5,0.009900990099009901
+manual_review,top1_error_pred_to_gold,植物 -> 化工,4,0.007920792079207921
+manual_review,top1_error_pred_to_gold,塑料橡胶 -> 贱金属,4,0.007920792079207921
+manual_review,top1_error_pred_to_gold,植物 -> 石料陶瓷玻璃,4,0.007920792079207921
+manual_review,top1_error_pred_to_gold,贱金属 -> 杂项,4,0.007920792079207921
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 塑料橡胶,8,0.015841584158415842
+manual_review,top3_miss_top1pred_to_gold,贱金属 -> 塑料橡胶,6,0.011881188118811881
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 贱金属,6,0.011881188118811881
+manual_review,top3_miss_top1pred_to_gold,贱金属 -> 石料陶瓷玻璃,5,0.009900990099009901
+manual_review,top3_miss_top1pred_to_gold,塑料橡胶 -> 木浆纸板,5,0.009900990099009901
+manual_review,top3_miss_top1pred_to_gold,植物 -> 化工,4,0.007920792079207921
+manual_review,top3_miss_top1pred_to_gold,塑料橡胶 -> 杂项,4,0.007920792079207921
+manual_review,top3_miss_top1pred_to_gold,贱金属 -> 杂项,4,0.007920792079207921
+manual_review,top3_miss_top1pred_to_gold,塑料橡胶 -> 纺织,3,0.005940594059405941
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 植物,3,0.005940594059405941
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 食品饮料,3,0.005940594059405941
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 木浆纸板,3,0.005940594059405941
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 纺织,3,0.005940594059405941
+manual_review,top3_miss_top1pred_to_gold,塑料橡胶 -> 贱金属,2,0.0039603960396039604
+manual_review,top3_miss_top1pred_to_gold,木浆纸板 -> 塑料橡胶,2,0.0039603960396039604
+manual_review,top3_miss_top1pred_to_gold,化工 -> 植物,2,0.0039603960396039604
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 车辆船舶,2,0.0039603960396039604
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 矿产品,2,0.0039603960396039604
+manual_review,top3_miss_top1pred_to_gold,机器电气 -> 木制品,2,0.0039603960396039604
+manual_review,top3_miss_top1pred_to_gold,化工 -> 皮革箱包,2,0.0039603960396039604
+manual_review,gold_distribution,塑料橡胶,104,0.20594059405940593
+manual_review,gold_distribution,机器电气,97,0.19207920792079208
+manual_review,gold_distribution,贱金属,93,0.18415841584158416
+manual_review,gold_distribution,化工,53,0.10495049504950495
+manual_review,gold_distribution,杂项,25,0.04950495049504951
+manual_review,gold_distribution,纺织,20,0.039603960396039604
+manual_review,gold_distribution,石料陶瓷玻璃,20,0.039603960396039604
+manual_review,gold_distribution,木浆纸板,16,0.031683168316831684
+manual_review,gold_distribution,车辆船舶,15,0.0297029702970297
+manual_review,gold_distribution,矿产品,13,0.02574257425742574
+manual_review,gold_distribution,光学精密,12,0.023762376237623763
+manual_review,gold_distribution,植物,10,0.019801980198019802
+manual_review,gold_distribution,食品饮料,9,0.01782178217821782
+manual_review,gold_distribution,皮革箱包,8,0.015841584158415842
+manual_review,gold_distribution,鞋帽伞杖,6,0.011881188118811881
+manual_review,gold_distribution,木制品,4,0.007920792079207921

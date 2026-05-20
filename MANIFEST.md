@@ -9,12 +9,12 @@ Created for GitHub handoff on 2026-05-20.
 - Final route guard configs in `configs/` and `outputs/llm_labeling_splits/`.
 - Silver-label train/test splits and final reports in `outputs/llm_labeling_splits/`.
 - Final HF augmentation CSV and metadata in `data/hf_data/`.
-- Raw Excel files in the repository root and `data/raw/`.
 - Project report files in `docs/`.
 
 ## Not Included
 
 - `api_mimo.txt` and any API key.
+- The three raw `.xlsx` files.
 - `__pycache__` or Python bytecode.
 - Run logs and smoke-test outputs.
 - Older intermediate zip bundles.
