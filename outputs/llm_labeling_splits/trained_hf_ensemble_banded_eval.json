@@ -1,0 +1,64 @@
+{
+  "rows": 3081,
+  "bands": [
+    {
+      "band": "auto_high",
+      "rule": "top1_confidence >= 0.9 and top1_top2_margin >= 0.75",
+      "rows": 1458,
+      "coverage": 0.473223,
+      "accuracy": 0.980796,
+      "avg_confidence": 0.963082,
+      "avg_margin": 0.951339
+    },
+    {
+      "band": "auto_normal",
+      "rule": "top1_confidence >= 0.75 and top1_top2_margin >= 0.45",
+      "rows": 593,
+      "coverage": 0.19247,
+      "accuracy": 0.900506,
+      "avg_confidence": 0.834728,
+      "avg_margin": 0.772331
+    },
+    {
+      "band": "review_candidate",
+      "rule": "top1_confidence >= 0.5 and top1_top2_margin >= 0.2",
+      "rows": 540,
+      "coverage": 0.175268,
+      "accuracy": 0.788889,
+      "avg_confidence": 0.63776,
+      "avg_margin": 0.490695
+    },
+    {
+      "band": "must_review",
+      "rule": "fallback",
+      "rows": 490,
+      "coverage": 0.159039,
+      "accuracy": 0.485714,
+      "avg_confidence": 0.356855,
+      "avg_margin": 0.135114
+    }
+  ],
+  "cumulative_auto_accept": [
+    {
+      "accept_through_band": "auto_high",
+      "auto_rows": 1458,
+      "auto_coverage": 0.473223,
+      "auto_accuracy": 0.980796,
+      "review_rows": 1623
+    },
+    {
+      "accept_through_band": "auto_normal",
+      "auto_rows": 2051,
+      "auto_coverage": 0.665693,
+      "auto_accuracy": 0.957582,
+      "review_rows": 1030
+    },
+    {
+      "accept_through_band": "review_candidate",
+      "auto_rows": 2591,
+      "auto_coverage": 0.840961,
+      "auto_accuracy": 0.922424,
+      "review_rows": 490
+    }
+  ]
+}

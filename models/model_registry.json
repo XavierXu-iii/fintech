@@ -1,0 +1,91 @@
+{
+  "created_at_utc": "2026-05-20T08:53:27+00:00",
+  "recommended_pipeline": {
+    "classifier_artifact": "models/hf_ensemble_top5.joblib",
+    "prediction_script": "scripts/predict_with_model_artifact.py",
+    "router_script": "scripts/route_topk_predictions.py",
+    "router_report": "outputs/llm_labeling_splits/trained_hf_ensemble_high_coverage_985_router_report.json",
+    "operating_summary": {
+      "auto_accept_rows": 1606,
+      "auto_accept_coverage": 0.521259,
+      "auto_accept_top1_accuracy": 0.985056,
+      "candidate_selection_rows": 970,
+      "candidate_selection_coverage": 0.314833,
+      "candidate_selection_top3_hit_rate": 0.968041,
+      "candidate_selection_top5_hit_rate": 0.984536,
+      "manual_review_rows": 505,
+      "manual_review_coverage": 0.163908
+    },
+    "routing_thresholds": {
+      "direct_top1": {
+        "confidence": 0.75,
+        "top1_top2_margin": 0.734845
+      },
+      "direct_top1_high_subtier": {
+        "confidence": 0.9,
+        "top1_top2_margin": 0.75
+      },
+      "topk_assist_min_confidence": 0.45,
+      "max_candidates": 5,
+      "downgrade_direct_normal_pred_labels": [
+        "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+        "矿产品",
+        "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+        "贱金属及其制品",
+        "塑料及其制品；橡胶及其制品",
+        "纺织原料及纺织制品"
+      ],
+      "downgrade_direct_all_pred_labels": [
+        "杂项制品",
+        "车辆、航空器、船舶及有关运输设备"
+      ],
+      "topk_to_manual_pred_labels": [
+        "植物产品"
+      ],
+      "manual_topk_rules": [
+        {
+          "pred_label": "贱金属及其制品",
+          "confidence_tier": "candidate",
+          "confidence_bands": [
+            "low",
+            "medium"
+          ]
+        },
+        {
+          "pred_label": "塑料及其制品；橡胶及其制品",
+          "confidence_tier": "candidate",
+          "confidence_bands": [
+            "low",
+            "medium_high"
+          ]
+        }
+      ],
+      "promote_topk_rules": []
+    }
+  },
+  "baseline_artifacts": [
+    "models/no_augmentation_tfidf_logreg.joblib",
+    "models/hf_augmented_tfidf_logreg.joblib",
+    "models/hf_ensemble_top5.joblib"
+  ],
+  "artifacts": [
+    {
+      "path": "models\\no_augmentation_tfidf_logreg.joblib",
+      "bytes": 3113032,
+      "artifact_type": "sklearn_single_model",
+      "model_name": "no_augmentation_tfidf_logreg"
+    },
+    {
+      "path": "models\\hf_augmented_tfidf_logreg.joblib",
+      "bytes": 9028918,
+      "artifact_type": "sklearn_single_model",
+      "model_name": "hf_augmented_tfidf_logreg"
+    },
+    {
+      "path": "models\\hf_ensemble_top5.joblib",
+      "bytes": 24327630,
+      "artifact_type": "sklearn_probability_ensemble",
+      "model_name": "hf_ensemble_top5"
+    }
+  ]
+}

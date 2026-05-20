@@ -1,0 +1,21 @@
+{
+  "downgrade_direct_all_pred_labels": [
+    "杂项制品",
+    "车辆、航空器、船舶及有关运输设备"
+  ],
+  "downgrade_direct_normal_pred_labels": [
+    "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+    "矿产品",
+    "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品",
+    "贱金属及其制品",
+    "塑料及其制品；橡胶及其制品",
+    "纺织原料及纺织制品"
+  ],
+  "topk_to_manual_pred_labels": [
+    "植物产品",
+    "贱金属及其制品",
+    "塑料及其制品；橡胶及其制品"
+  ],
+  "promote_topk_rules": [],
+  "note": "Strict Top3 refinement: same direct guards as the balanced config, but also sends Top3-assisted base-metal and plastic-rubber predictions to manual review because their Top3 hit rates are below 90%."
+}

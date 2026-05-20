@@ -1,0 +1,10 @@
+{
+  "downgrade_direct_normal_pred_labels": [
+    "杂项制品",
+    "光学、照相、电影、计量、检验、疗或外科用仪器及设备、精密仪器及设备；钟表；乐器；上述物品的零件、附件",
+    "矿产品",
+    "车辆、航空器、船舶及有关运输设备",
+    "石料、石膏、水泥、石棉、云母及类似材料的制品；陶瓷产品；玻璃及其制品"
+  ],
+  "note": "Validation-derived guard: these predicted classes had weak precision in the normal direct tier, so only high-tier predictions should auto-accept; normal-tier predictions are routed to top-k assisted review."
+}
