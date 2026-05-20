@@ -1,0 +1,14 @@
+api_mimo.txt
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+outputs/intermediate_outputs*.zip
+outputs/fintech_project_bundle*.zip
+*.zip

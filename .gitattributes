@@ -1,0 +1,5 @@
+*.joblib binary
+*.xlsx binary
+*.png binary
+*.pdf binary
+*.docx binary
