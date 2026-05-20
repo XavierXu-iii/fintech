@@ -1,0 +1,12 @@
+﻿stage,method,report,top1,top2,top3,top5,macro_f1,weighted_f1,band_rows,band_coverage,band_accuracy,avg_confidence,avg_margin,cumulative_coverage,cumulative_accuracy,direct_rows,direct_coverage,direct_top1_accuracy,topk_rows,topk_coverage,topk_top5_hit_rate,manual_rows,manual_coverage
+classifier,MiMo,mimo_silver_test_eval_report.json,0.779942,0.90198,0.941253,,0.69795,0.784315,,,,,,,,,,,,,,,
+classifier,Supervised,trained_top3_eval_report.json,0.834469,0.916261,0.944823,,0.751906,0.835491,,,,,,,,,,,,,,,
+classifier,+ Augmentation,trained_hf_augmented_eval_report.json,0.850373,0.920805,0.950341,,0.781065,0.851291,,,,,,,,,,,,,,,
+classifier,+ Ensemble,trained_hf_ensemble_top5_eval_report.json,0.85297,0.922428,0.950665,0.975008,0.780881,0.853079,,,,,,,,,,,,,,,
+bucket,High,trained_hf_ensemble_banded_eval.json,,,,,,,1458,0.473223,0.980796,0.963082,0.951339,0.473223,0.980796,,,,,,,,
+bucket,Normal,trained_hf_ensemble_banded_eval.json,,,,,,,593,0.19247,0.900506,0.834728,0.772331,0.665693,0.957582,,,,,,,,
+bucket,Candidate,trained_hf_ensemble_banded_eval.json,,,,,,,540,0.175268,0.788889,0.63776,0.490695,0.840961,0.922424,,,,,,,,
+bucket,Review,trained_hf_ensemble_banded_eval.json,,,,,,,490,0.159039,0.485714,0.356855,0.135114,,,,,,,,,,
+router,Guarded,trained_hf_ensemble_guarded_top5_router_report.json,,,,,,,,,,,,,,1935,0.628043,0.973127,766,0.248621,0.972585,380,0.123337
+router,Targeted,trained_hf_ensemble_refined_targeted_top5_router_report.json,,,,,,,,,,,,,,1701,0.552093,0.981188,885,0.287244,0.984181,495,0.160662
+router,High-coverage 98.5,trained_hf_ensemble_high_coverage_985_router_report.json,,,,,,,,,,,,,,1606,0.521259,0.985056,970,0.314833,0.984536,505,0.163908

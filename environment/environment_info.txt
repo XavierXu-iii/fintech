@@ -1,0 +1,3 @@
+﻿python=3.12.12 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 20:05:38) [MSC v.1929 64 bit (AMD64)]
+platform=Windows-11-10.0.26200-SP0
+executable=C:\Users\MLTZ\AppData\Local\conda\conda\envs\anaconda-finance\python.exe

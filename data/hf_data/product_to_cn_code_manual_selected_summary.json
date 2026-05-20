@@ -1,0 +1,55 @@
+{
+  "records": 18654,
+  "unfilled_final_code": 0,
+  "final_selection_source_counts": {
+    "selected_primary_same_chapter": 1704,
+    "mapped_single_cn_code": 15834,
+    "forced_primary_cross_chapter": 1112,
+    "manual_underlying_hts_853661": 2,
+    "manual_underlying_hts_840140": 1,
+    "manual_description_lookup": 1
+  },
+  "final_reliability_counts": {
+    "medium": 1704,
+    "high": 8116,
+    "medium_review_recommended": 7718,
+    "low_for_exact_code_medium_for_primary_class": 1112,
+    "manual_medium": 3,
+    "manual_low_review_recommended": 1
+  },
+  "preserve_multi_codes_count": 2816,
+  "manual_filled_records": {
+    "train:1032": {
+      "code": "8536610000",
+      "confidence": "0.93",
+      "source": "manual_underlying_hts_853661",
+      "note": "The CROSS reasoning states that 9902.23.30 is a special treatment line whose underlying lamp-holder subheading is 8536.61.0000.",
+      "name": "电压≤1000伏的灯座"
+    },
+    "train:4678": {
+      "code": "8536610000",
+      "confidence": "0.93",
+      "source": "manual_underlying_hts_853661",
+      "note": "The product is a porcelain lamp holder with socket; CROSS reasoning states the underlying subheading is 8536.61.0000.",
+      "name": "电压≤1000伏的灯座"
+    },
+    "train:2000": {
+      "code": "8401409040",
+      "confidence": "0.90",
+      "source": "manual_underlying_hts_840140",
+      "note": "The CROSS reasoning gives underlying HTS 8401.40.00. The China line explicitly covers nuclear reactor pressure vessels/top plates and control rod drive structures.",
+      "name": "专门设计或制造来用于容纳核反应堆堆芯的压力容器(包括其顶板) ；专用于核反应堆裂变过程的控制棒、支承结构或悬吊结构、棒驱动器或棒导向管；核反应堆压力管"
+    },
+    "train:8024": {
+      "code": "7507200000",
+      "confidence": "0.70",
+      "source": "manual_description_lookup",
+      "note": "CROSS did not provide a HTS code. Hastelloy C276 is a nickel alloy; nipples are threaded short pipe fittings used to connect valves and fittings.",
+      "name": "镍及镍合金管子附件"
+    }
+  },
+  "outputs": {
+    "csv": "data\\hf_data\\product_to_cn_code_manual_selected.csv",
+    "jsonl": "data\\hf_data\\product_to_cn_code_manual_selected.jsonl"
+  }
+}

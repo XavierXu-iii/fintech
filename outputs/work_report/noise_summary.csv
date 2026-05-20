@@ -1,0 +1,14 @@
+noise_type,count,share
+newline_or_literal_backslash_n,19581,0.691786
+slash_or_backslash,20093,0.709875
+hs_code_context,1268,0.044798
+mixed_alnum_model,8981,0.317294
+package_unit,2718,0.096025
+weight_unit,1597,0.056421
+volume_unit,842,0.029747
+container_number,353,0.012471
+trade_document_terms,573,0.020244
+dimension_pattern,315,0.011129
+temperature_or_reefer,66,0.002332
+contains_chinese,2601,0.091892
+extractable_hs_code,7121,0.251581
